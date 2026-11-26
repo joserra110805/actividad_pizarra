@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Apellidos</th>
+                <th>Fecha nacimiento</th>
+                <th>Localidad</th>
+                <th>Sexo</th>
+                <th>Nota media</th>
+            </tr>
+        </thead>
+
+        <tbody id="cuerpo">
+        </tbody>
+    </table>
+
+    <button onclick="filtrar_nombre()">filtrar nombre</button>
+    <button onclick="vaciar_tabla()">vaciar tabla</button>
+    <button onclick="mostar_max_min()">mostar_max_min</button>
+    <button onclick="añadir_alumno()">añadir nuevo</button>
+    <button onclick="eliminar_alumno()">eliminar alumno</button>
+    <button onclick="resetear_tabla()">resetear tabla</button>
+    <button onclick="total_alumnos()">total alumnos</button>
+    <button onclick="eliminar_duplicados()">eliminar duplicados</button>
+
+</body>
+</html>
